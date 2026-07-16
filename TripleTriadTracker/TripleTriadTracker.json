@@ -1,0 +1,12 @@
+{
+  "Author": "altan",
+  "Name": "Triple Triad Tracker",
+  "Punchline": "Tracks your Triple Triad Cards.",
+  "Description": "Tracks your Triple Triad collection with filters to show what you have uncollected and where you can find each card.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "triple triad",
+    "plugin",
+    "collection"
+  ]
+}
